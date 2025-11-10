@@ -1,0 +1,3 @@
+# Đóng exe --onedir theo lệnh dưới nhé bờ rồ
+
+pyinstaller --onedir --noconsole --hidden-import PySide6.QtWebEngineWidgets --hidden-import PySide6.QtWebEngineCore --hidden-import PyQt6.QtNetwork --version-file version_info.txt -n AgentGUI agent_gui.py
