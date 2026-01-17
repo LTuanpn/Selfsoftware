@@ -1,7 +1,0 @@
-{
-  "gui_path": "C:\\Users\\Public\\AgentGUI\\AgentGUI.exe",
-  "icon_path": "C:\\Users\\Public\\AgentGUI\\selfservicetest.ico",
-  "shortcut_name": "Agent GUI.lnk",
-  "server_url": "http://42.112.145.236:5050",
-  "token": "super-secret-token"
-}
